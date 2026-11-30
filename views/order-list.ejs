@@ -42,7 +42,7 @@
                         <div class="order-details-grid">
                             <div class="detail">
                                 <span class="detail-label">Total Amount</span>
-                                <span class="detail-value amount">$<%= parseFloat(order.order_total).toFixed(2) %></span>
+                                <span class="detail-value amount">₹<%= parseFloat(order.order_total).toFixed(2) %></span>
                             </div>
                             <div class="detail">
                                 <span class="detail-label">Payment Method</span>
@@ -63,7 +63,7 @@
                                             <div class="item-name"><%= item.product_name %></div>
                                             <div class="item-details">
                                                 <span>Qty: <%= item.quantity %></span>
-                                                <span>Price: $<%= parseFloat(item.price).toFixed(2) %></span>
+                                                <span>Price: ₹<%= parseFloat(item.price).toFixed(2) %></span>
                                             </div>
                                         </div>
                                     <% }) %>

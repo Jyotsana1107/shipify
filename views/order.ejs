@@ -26,7 +26,7 @@
                             <p class="item-name"><%= product.name %></p>
                             <p class="item-qty">Qty: <%= product.quantity %></p>
                         </div>
-                        <p class="item-price">$<%= (product.price * product.quantity).toFixed(2) %></p>
+                        <p class="item-price">₹<%= (product.price * product.quantity).toFixed(2) %></p>
                     </div>
                     <% }) %>
                 </div>
@@ -35,7 +35,7 @@
                     <% total += product.price * product.quantity; %>
                 <% }) %>
                 <div class="summary-total">
-                    <strong>Total Amount: $<%= total.toFixed(2) %></strong>
+                    <strong>Total Amount: ₹<%= total.toFixed(2) %></strong>
                 </div>
             </div>
 

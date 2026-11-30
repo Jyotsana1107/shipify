@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             const result = await response.json();
             if (response.ok) {
-                alert(`Order Placed Successfully!\nOrder ID: ${result.orderId}\nTotal: $${result.total.toFixed(2)}`);
+                alert(`Order Placed Successfully!\nOrder ID: ${result.orderId}\nTotal: ₹${result.total.toFixed(2)}`);
 
                 //to send email
                 
